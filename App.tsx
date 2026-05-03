@@ -14,7 +14,7 @@ import React from 'react';
     const App: React.FC = () => {
       return (
         <Theme appearance="light" radius="large" scaling="100%">
-          <Router>
+          <Router basename="/Lumina">
             <main className="min-h-screen font-sans selection:bg-indigo-100 selection:text-indigo-900">
               <Routes>
                 <Route path="/" element={<Home />} />
